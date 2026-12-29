@@ -28,7 +28,7 @@ jobs:
       - run: python knife.py build
         env:
           SITE_URL: https://knife-starter.systemthinking.sk
-      - uses: actions/upload-pages-artifact@v4
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: publishing/docusaurus/build
   nasad:
