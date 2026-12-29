@@ -1,0 +1,8 @@
+id: "{{ID}}"
+verzia: 0.1-draft
+otazok_na_lekciu: 5
+hranica: 4
+kviz: _kviz.md
+uloha: _uloha.md
+lekcie:
+  - L1-uvod.md

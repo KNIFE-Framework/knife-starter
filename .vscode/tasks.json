@@ -1,0 +1,89 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "KNIFE: Ukáž web (živý náhľad)",
+      "detail": "Otvorí web a priebežne ho obnovuje. Zastavíš ho ikonou koša.",
+      "type": "shell",
+      "command": "python3",
+      "windows": {
+        "command": "python"
+      },
+      "args": [
+        "knife.py",
+        "dev"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      },
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    },
+    {
+      "label": "KNIFE: Ukáž web s vyhľadávaním",
+      "detail": "Zostaví web a zobrazí ho na localhost:3000. Trvá dlhšie.",
+      "type": "shell",
+      "command": "python3 knife.py build && python3 knife.py serve",
+      "windows": {
+        "command": "python knife.py build; if ($?) { python knife.py serve }"
+      },
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    },
+    {
+      "label": "KNIFE: Skontroluj záznamy",
+      "detail": "Nič nemení.",
+      "type": "shell",
+      "command": "python3",
+      "windows": {
+        "command": "python"
+      },
+      "args": [
+        "knife.py",
+        "check"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    },
+    {
+      "label": "KNIFE: Prvé nastavenie",
+      "detail": "Raz po klone: autor, názov webu, licencia, jazyk.",
+      "type": "shell",
+      "command": "python3",
+      "windows": {
+        "command": "python"
+      },
+      "args": [
+        "knife.py",
+        "setup"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    }
+  ]
+}

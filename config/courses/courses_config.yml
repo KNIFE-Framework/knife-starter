@@ -1,0 +1,9 @@
+# 🎓 Kurzy
+dao: "course"
+content_dir: "content/docs/sk/courses"
+template_fm: "core/templates/system/FM-Core.md"
+template_root: "core/templates/content/courses/body"
+id_prefix: "COUR_"
+locale: "sk"
+defaults:
+  status: "backlog"

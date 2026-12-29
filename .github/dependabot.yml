@@ -1,0 +1,18 @@
+# Údržba platformy: týždenne navrhne aktualizácie ako pull request, test ich overí.
+# V kópiách používateľov tento súbor zmaže `knife.py setup`.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /publishing/docusaurus
+    target-branch: main
+    schedule: { interval: weekly }
+    groups:
+      docusaurus: { patterns: ["@docusaurus/*"] }
+      ostatne: { patterns: ["*"], update-types: ["minor", "patch"] }
+    ignore:
+      - { dependency-name: "react", update-types: ["version-update:semver-major"] }
+      - { dependency-name: "react-dom", update-types: ["version-update:semver-major"] }
+  - package-ecosystem: github-actions
+    directory: /
+    target-branch: main
+    schedule: { interval: monthly }

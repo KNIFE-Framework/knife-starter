@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="950" viewBox="0 0 1600 950" font-family="Helvetica, Arial, sans-serif">
+<rect width="1600" height="950" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect x="30" y="40" width="1260" height="190" rx="18" fill="#fef3c7" stroke="#d97706" stroke-width="3"/>
+<text x="660.0" y="88" font-size="30" text-anchor="middle" fill="#0f172a" font-weight="bold">claude.ai/code (web a mobil)</text>
+<text x="660.0" y="132" font-size="23" text-anchor="middle" fill="#0f172a">Claude Code beží v cloude</text>
+<text x="660.0" y="168" font-size="23" text-anchor="middle" fill="#0f172a">pracuje s kópiou repozitára z GitHubu</text>
+<rect x="1320" y="40" width="250" height="190" rx="18" fill="#f1f5f9" stroke="#94a3b8" stroke-width="3"/>
+<text x="1445.0" y="88" font-size="30" text-anchor="middle" fill="#0f172a" font-weight="bold">claude.ai Chat</text>
+<text x="1445.0" y="132" font-size="23" text-anchor="middle" fill="#0f172a">obyčajné</text>
+<text x="1445.0" y="168" font-size="23" text-anchor="middle" fill="#0f172a">rozhovory</text>
+<rect x="30" y="470" width="1540" height="450" rx="18" fill="#ede9fe" stroke="#7c3aed" stroke-width="3"/>
+<text x="520" y="515" font-size="34" text-anchor="middle" fill="#0f172a" font-weight="bold">Môj počítač</text>
+<rect x="60" y="545" width="380" height="160" rx="18" fill="#ffffff" stroke="#7c3aed" stroke-width="3"/>
+<text x="250.0" y="593" font-size="30" text-anchor="middle" fill="#0f172a" font-weight="bold">VS Code</text>
+<text x="250.0" y="637" font-size="23" text-anchor="middle" fill="#0f172a">rozšírenie Claude Code</text>
+<rect x="610" y="545" width="380" height="160" rx="18" fill="#ffffff" stroke="#7c3aed" stroke-width="3"/>
+<text x="800.0" y="593" font-size="30" text-anchor="middle" fill="#0f172a" font-weight="bold">Terminál</text>
+<text x="800.0" y="637" font-size="23" text-anchor="middle" fill="#0f172a">samostatný aj vo VS Code</text>
+<rect x="1160" y="545" width="380" height="160" rx="18" fill="#ffffff" stroke="#7c3aed" stroke-width="3"/>
+<text x="1350.0" y="593" font-size="30" text-anchor="middle" fill="#0f172a" font-weight="bold">Claude Desktop</text>
+<text x="1350.0" y="637" font-size="23" text-anchor="middle" fill="#0f172a">karta Code</text>
+<line x1="463.0" y1="625.0" x2="587.0" y2="625.0" stroke="#334155" stroke-width="5"/>
+<polygon points="605,625 583.0,636.0 583.0,614.0" fill="#334155"/>
+<polygon points="445,625 467.0,614.0 467.0,636.0" fill="#334155"/>
+<text x="525" y="603" font-size="22" text-anchor="middle" fill="#0f172a">história</text>
+<line x1="995" y1="625" x2="1137.0" y2="625.0" stroke="#334155" stroke-width="5"/>
+<polygon points="1155,625 1133.0,636.0 1133.0,614.0" fill="#334155"/>
+<text x="1075" y="603" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">/resume</text>
+<line x1="250" y1="232" x2="250.0" y2="522.0" stroke="#334155" stroke-width="5"/>
+<polygon points="250,540 239.0,518.0 261.0,518.0" fill="#334155"/>
+<text x="270" y="340" font-size="25" text-anchor="start" fill="#0f172a" font-weight="bold">záložka Cloud</text>
+<text x="270" y="372" font-size="21" text-anchor="start" fill="#475569">kópia rozhovoru</text>
+<line x1="800" y1="232" x2="800.0" y2="522.0" stroke="#334155" stroke-width="5"/>
+<polygon points="800,540 789.0,518.0 811.0,518.0" fill="#334155"/>
+<text x="820" y="340" font-size="25" text-anchor="start" fill="#0f172a" font-weight="bold">--teleport</text>
+<text x="820" y="372" font-size="21" text-anchor="start" fill="#475569">stiahne rozhovor</text>
+<line x1="1220" y1="540" x2="1220.0" y2="250.0" stroke="#334155" stroke-width="5"/>
+<polygon points="1220,232 1231.0,254.0 1209.0,254.0" fill="#334155"/>
+<text x="1240" y="340" font-size="25" text-anchor="start" fill="#0f172a" font-weight="bold">Continue</text>
+<text x="1240" y="372" font-size="21" text-anchor="start" fill="#475569">in cloud</text>
+<rect x="400" y="770" width="800" height="120" rx="18" fill="#dcfce7" stroke="#16a34a" stroke-width="3"/>
+<text x="800.0" y="818" font-size="30" text-anchor="middle" fill="#0f172a" font-weight="bold">priečinok moj-knife</text>
+<text x="800.0" y="862" font-size="23" text-anchor="middle" fill="#0f172a">súbory vidia všetky tri okná</text>
+<line x1="250" y1="710" x2="379.70647700843386" y2="790.5074684879934" stroke="#334155" stroke-width="5"/>
+<polygon points="395,800 370.50692486408184,797.7440588690602 382.108907823201,779.0519752127016" fill="#334155"/>
+<line x1="800" y1="710" x2="800.0" y2="747.0" stroke="#334155" stroke-width="5"/>
+<polygon points="800,765 789.0,743.0 811.0,743.0" fill="#334155"/>
+<line x1="1350" y1="710" x2="1220.293522991566" y2="790.5074684879934" stroke="#334155" stroke-width="5"/>
+<polygon points="1205,800 1217.891092176799,779.0519752127016 1229.4930751359182,797.7440588690602" fill="#334155"/>
+</svg>

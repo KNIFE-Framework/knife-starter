@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" font-family="Helvetica, Arial, sans-serif">
+<rect width="1600" height="1000" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<text x="800" y="50" font-size="30" text-anchor="middle" fill="#475569" font-weight="bold">Servery na internete</text>
+<rect x="30" y="80" width="700" height="300" rx="18" fill="#f1f5f9" stroke="#475569" stroke-width="3"/>
+<text x="380" y="125" font-size="36" text-anchor="middle" fill="#0f172a" font-weight="bold">GitHub</text>
+<rect x="55" y="165" width="260" height="180" rx="18" fill="#ffffff" stroke="#64748b" stroke-width="3"/>
+<text x="185" y="235" font-size="30" text-anchor="middle" fill="#0f172a" font-weight="bold">Štartér</text>
+<text x="185" y="278" font-size="24" text-anchor="middle" fill="#0f172a">šablóna</text>
+<text x="185" y="310" font-size="22" text-anchor="middle" fill="#64748b">(nie je tvoja)</text>
+<rect x="445" y="165" width="260" height="180" rx="18" fill="#dcfce7" stroke="#16a34a" stroke-width="3"/>
+<text x="575" y="235" font-size="30" text-anchor="middle" fill="#0f172a" font-weight="bold">Môj</text>
+<text x="575" y="272" font-size="30" text-anchor="middle" fill="#0f172a" font-weight="bold">repozitár</text>
+<text x="575" y="312" font-size="24" text-anchor="middle" fill="#0f172a">moj-knife</text>
+<line x1="320" y1="255" x2="420.0" y2="255.0" stroke="#334155" stroke-width="5"/>
+<polygon points="438,255 416.0,266.0 416.0,244.0" fill="#334155"/>
+<text x="380" y="232" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">COPY</text>
+<text x="380" y="292" font-size="22" text-anchor="middle" fill="#0f172a">raz</text>
+<rect x="770" y="80" width="380" height="300" rx="18" fill="#fef3c7" stroke="#d97706" stroke-width="3"/>
+<text x="960" y="125" font-size="32" text-anchor="middle" fill="#0f172a" font-weight="bold">Umelá inteligencia</text>
+<text x="960" y="200" font-size="30" text-anchor="middle" fill="#0f172a">Claude</text>
+<text x="960" y="255" font-size="30" text-anchor="middle" fill="#0f172a">Gemini</text>
+<text x="960" y="310" font-size="30" text-anchor="middle" fill="#0f172a">a ďalšie</text>
+<rect x="1190" y="80" width="380" height="300" rx="18" fill="#e0f2fe" stroke="#0284c7" stroke-width="3"/>
+<text x="1380" y="125" font-size="30" text-anchor="middle" fill="#0f172a" font-weight="bold">Poznámky a dokumenty</text>
+<text x="1380" y="200" font-size="30" text-anchor="middle" fill="#0f172a">OneNote</text>
+<text x="1380" y="255" font-size="30" text-anchor="middle" fill="#0f172a">MS Office</text>
+<text x="1380" y="310" font-size="30" text-anchor="middle" fill="#0f172a">Google Dokumenty</text>
+<line x1="520" y1="350" x2="520.0" y2="557.0" stroke="#334155" stroke-width="5"/>
+<polygon points="520,575 509.0,553.0 531.0,553.0" fill="#334155"/>
+<text x="505" y="455" font-size="26" text-anchor="end" fill="#0f172a" font-weight="bold">CLONE</text>
+<text x="505" y="490" font-size="22" text-anchor="end" fill="#0f172a">raz</text>
+<line x1="630" y1="575" x2="630.0" y2="368.0" stroke="#334155" stroke-width="5"/>
+<polygon points="630,350 641.0,372.0 619.0,372.0" fill="#334155"/>
+<text x="648" y="455" font-size="26" text-anchor="start" fill="#0f172a" font-weight="bold">PUSH</text>
+<text x="648" y="490" font-size="22" text-anchor="start" fill="#0f172a">po práci</text>
+<line x1="960.0" y1="406.0" x2="960.0" y2="557.0" stroke="#334155" stroke-width="5"/>
+<polygon points="960,575 949.0,553.0 971.0,553.0" fill="#334155"/>
+<polygon points="960,388 971.0,410.0 949.0,410.0" fill="#334155"/>
+<text x="978" y="455" font-size="24" text-anchor="start" fill="#0f172a">otázky</text>
+<text x="978" y="490" font-size="24" text-anchor="start" fill="#0f172a">a odpovede</text>
+<line x1="1380.0" y1="406.0" x2="1380.0" y2="557.0" stroke="#334155" stroke-width="5"/>
+<polygon points="1380,575 1369.0,553.0 1391.0,553.0" fill="#334155"/>
+<polygon points="1380,388 1391.0,410.0 1369.0,410.0" fill="#334155"/>
+<text x="1362" y="455" font-size="24" text-anchor="end" fill="#0f172a">snímky</text>
+<text x="1362" y="490" font-size="24" text-anchor="end" fill="#0f172a">a poznámky</text>
+<rect x="180" y="585" width="1400" height="200" rx="18" fill="#ede9fe" stroke="#7c3aed" stroke-width="3"/>
+<text x="880" y="630" font-size="36" text-anchor="middle" fill="#0f172a" font-weight="bold">Môj počítač</text>
+<rect x="300" y="660" width="480" height="100" rx="18" fill="#ffffff" stroke="#7c3aed" stroke-width="3"/>
+<text x="540" y="700" font-size="28" text-anchor="middle" fill="#0f172a" font-weight="bold">priečinok moj-knife</text>
+<text x="540" y="738" font-size="24" text-anchor="middle" fill="#0f172a">úpravy a COMMIT</text>
+<rect x="810" y="660" width="330" height="100" rx="18" fill="#ffffff" stroke="#7c3aed" stroke-width="3"/>
+<text x="975" y="703" font-size="28" text-anchor="middle" fill="#0f172a" font-weight="bold">okno s Claude</text>
+<text x="975" y="738" font-size="21" text-anchor="middle" fill="#0f172a">Desktop, VS Code, terminál, web</text>
+<rect x="1220" y="660" width="320" height="100" rx="18" fill="#ffffff" stroke="#7c3aed" stroke-width="3"/>
+<text x="1380" y="703" font-size="28" text-anchor="middle" fill="#0f172a" font-weight="bold">poznámky</text>
+<text x="1380" y="738" font-size="21" text-anchor="middle" fill="#0f172a">aplikácia, napr. OneNote</text>
+<line x1="880.0" y1="813.0" x2="880.0" y2="834.0" stroke="#334155" stroke-width="5"/>
+<polygon points="880,852 869.0,830.0 891.0,830.0" fill="#334155"/>
+<polygon points="880,795 891.0,817.0 869.0,817.0" fill="#334155"/>
+<g stroke="#0f172a" stroke-width="7" fill="none" stroke-linecap="round"><circle cx="880" cy="880" r="22"/><path d="M880 902 V945 M845 918 H915 M880 945 L852 982 M880 945 L908 982"/></g>
+<text x="945" y="935" font-size="34" text-anchor="start" fill="#0f172a" font-weight="bold">Ja</text>
+</svg>
