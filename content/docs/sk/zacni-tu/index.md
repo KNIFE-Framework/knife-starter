@@ -12,7 +12,11 @@ Platí to pre Windows, Mac aj Linux. Kde sa líšia, je to napísané.
 
 **Stratil(a) si sa? Napíš Claude `/helpme`.** Všetko, čo sa dá napísať, je v [ťaháku](./prikazy.md).
 
+> **Zadarmo:** šablóna, tento návod, tvoj prvý záznam a web (kroky 1 až 6). **Platené:** kurz s AI tútorom a webinár, začínajú krokom 7. Plán Claude Pro platíš firme Anthropic. [Pozri príbeh a ponuku](./ponuka.md).
+
 ## O čom to celé je
+
+Vyriešil(a) si niečo a o tri mesiace to riešiš znova, lebo si nepamätáš ako? Tu si to zapíšeš tak, že to nájdeš a môžeš ukázať.
 
 Naučíš sa **cestovať v čase** a mať **dielňu vždy pripravenú a upratanú**.
 
@@ -32,7 +36,7 @@ Claude sa dá otvoriť vo viacerých oknách. Čo v ktorom uvidíš, a ako spolu
 
 ## Skôr než sa rozhodneš: čo budeš potrebovať
 
-![Na počítači bude aplikácia Claude, programy Git, GitHub CLI, Python a Node.js a priečinok s projektom, ktorý sa spája s tvojím repozitárom na GitHube](./img/potrebne.png)
+![Na počítači bude aplikácia Claude, programy Git, GitHub CLI, Python a Node.js a priečinok s projektom. Potrebuješ účet Claude s plánom Pro alebo vyšším a účet GitHub Free. Vlastná doména, cloudové úložisko a poznámkový blok sú výhodou](./img/potrebne.png)
 
 ### Programy
 
@@ -194,7 +198,9 @@ Napíš Claude vlastnými slovami:
 
 Tvoj progres z kurzu ostáva len na tvojom počítači.
 
-## 7. Pokračovanie: kurz
+## 7. Pokračovanie: platený kurz
+
+**Tu sa končí bezplatná časť.** Príbeh, obsah a prihlásenie sú na stránke [Platený kurz a webinár](./ponuka.md).
 
 Po krokoch 1 až 6 máš pripravené prostredie, prvý záznam a svoj web. To je základ a zároveň príprava na kurz.
 
