@@ -194,6 +194,21 @@ Napíš Claude vlastnými slovami:
 
 Tvoj progres z kurzu ostáva len na tvojom počítači.
 
+## 7. Pokračovanie: kurz
+
+Po krokoch 1 až 6 máš pripravené prostredie, prvý záznam a svoj web. To je základ a zároveň príprava na kurz.
+
+**Kurz KNIFES Fundamentals** (platený, prihlasovanie pripravujeme):
+
+| Časť | Čo sa naučíš | Čo vytvoríš |
+|---|---|---|
+| Lekcia 1: Prečo KNIFE | na čo KNIFE slúži | vetu o probléme, ktorý riešiš |
+| Lekcia 2: Štruktúra | z akých častí sa záznam skladá | rozbor jedného KNIFE |
+| Lekcia 3: Vlastný KNIFE | ako napísať dokument s overiteľným príkladom | rozpracovaný vlastný KNIFE |
+| Praktická úloha | overiť si, že tvoj návod funguje | hotový KNIFE |
+
+Kurz vedie AI tútor, po lekciách sú krátke kvízy. Budeš pokračovať vo svojom projekte `moj-knife`, nezačínaš odznova.
+
 ---
 
 ## Keď sa zasekneš
